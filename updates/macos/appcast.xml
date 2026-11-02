@@ -4,24 +4,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Wiped Setup</title>
         <item>
-            <title>1.2.1</title>
-            <pubDate>Thu, 22 Oct 2026 10:34:40 -0400</pubDate>
+            <title>1.2.2</title>
+            <pubDate>Tue, 27 Oct 2026 21:02:06 -0400</pubDate>
             <link>https://www.wiped.me</link>
-            <sparkle:version>51</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Wiped Setup 1.2.1 for macOS
+            <description sparkle:format="markdown"><![CDATA[Wiped 1.2.2
 
-- Updated Apple Account sign-in for installation and on-iPhone renewal.
-- Retained app name and icon customization with the updated sign-in flow.
-- Refreshed the Mac setup interface and allowed closing Setup during installation.
+- Apple Account sign-in and iPhone renewal now support SMS verification codes as well as trusted-device codes.
+- Faster secure phone-update and saved-login preparation.
+- Improved installation progress, interruption recovery and clearer retry choices.
+- Custom app names and icons remain available through renewal and phone updates.
+- Refreshed Mac Setup interface.
 
-Includes Wiped for iPhone 1.2.1 (build51). Available for Intel and Apple Silicon Macs.
+Updating Setup does not replace Wiped on your iPhone by itself. Run Setup with Fresh install unchecked to retain your existing data, or use the prepared phone updater.
 ]]></description>
-            <enclosure url="https://github.com/hyperthebest/wiped_ios_instller/releases/download/wiped_ios_1.2.1/Wiped_ios_1.2.1.dmg" length="29600500" type="application/octet-stream" sparkle:edSignature="AVlBS1+OtOhYrG5OmfDQTwnnl2vkKsF2TH+btiuNZ+mUQjTOeegEdG6zOSK149DlYNl0WjlmBeRhVx3y+iQ7Cg=="></enclosure>
+            <enclosure url="https://github.com/hyperthebest/wiped_ios_instller/releases/download/wiped_ios_1.2.2/Wiped_ios_1.2.2.dmg" length="43934954" type="application/octet-stream" sparkle:edSignature="ra+XhgIDW5Ui8iQSYknRKRp10XrZT0gyiQUB/s01cR1iI58YwgIyzN7nb+ZvyXlL5b1H+SO05v2Z2MdVMpCjAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kxHCV5/up3cD3nTd84Hqg5F+vwpPDEjrXdaj+srf7pyYmz9cEJ5+I+G7/DZqjtGfKB5DIdz4wRVucrtB/neVAA==
-length: 1540
+edSignature: pxe3HTYTUGr3zI0MPjTDTJ5N2T47cVRQm/2OcO/Lt+//BYa8SOk1nwf9SYaAu4Jz67T33Fy0FcwxqE7OpRUzAA==
+length: 1742
 -->
