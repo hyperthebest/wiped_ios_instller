@@ -5,9 +5,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Wiped Setup</title>
         <item>
             <title>1.3.2</title>
-            <pubDate>Fri, 25 Dec 2026 21:13:55 -0500</pubDate>
+            <pubDate>Sat, 26 Dec 2026 13:01:59 -0500</pubDate>
             <link>https://www.wiped.me</link>
-            <sparkle:version>87</sparkle:version>
+            <sparkle:version>88</sparkle:version>
             <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[# Wiped 1.3.2
@@ -20,12 +20,12 @@ Wiped Setup for Mac now installs Wiped 1.3.2 on your iPhone.
 - Trying again after a sign-in problem is quicker: Wiped Setup reuses your Apple sign-in on this Mac instead of starting over.
 - If Apple is limiting sign-ins on your network, Wiped Setup now says so and tells you what to do.
 - Fixes "Couldn't reach Apple (code -1005)" right after entering the verification code.
-- Fixes "Apple reference -29004" when signing in. Apple changed its sign-in checks on December 25; Wiped Setup now keeps getting new sign-in checks until Apple accepts one (this can take up to 3 minutes) before your password is sent.
+- Fixes "Apple reference -29004" when signing in. Apple changed its sign-in checks on December 25; Wiped Setup now keeps getting new sign-in checks until Apple accepts one before your password is sent, waits and carries on when Apple asks it to slow down instead of stopping with "Connection to Apple dropped", and sends Apple the same Mac details other sign-in tools now use. This can take a few minutes.
 ]]></description>
-            <enclosure url="https://github.com/hyperthebest/wiped_ios_instller/releases/download/wiped_ios_1.3.2_build87/Wiped_ios_1.3.2_build87.dmg" length="44118920" type="application/octet-stream" sparkle:edSignature="Co4B4a8FwHBxLGaUKpqKy2ai71UVmethSnfRzapG4vIS4Ch3rrYRZECGp+UfrJiJo768H3Pb9pkh6IjIt/ayDQ=="></enclosure>
+            <enclosure url="https://github.com/hyperthebest/wiped_ios_instller/releases/download/wiped_ios_1.3.2_build88/Wiped_ios_1.3.2_build88.dmg" length="44127212" type="application/octet-stream" sparkle:edSignature="/W1KHjXy0ppe02pYcaMx+Mi4VeInOwqd21r4jOgzI4d7MvXlyU31dZ2xkNRGpf0PV4xvclhur+XQ4mqpP59TBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BvUWuglGCh6Jd5MCoDSd2sj2t4FZRjp75cpimLyK56AaspDIiCss2gKLqzpM4IlCMAs3LRZJo3OJ6/LLlJsiDw==
-length: 2138
+edSignature: WZqalv8x/nnAtgX7x50xtg98qTiujms5k0uULbnf0LPOsTPyopqpzIU1tQWwXrvMnjrCgSWvn13VyExpWJSjBQ==
+length: 2310
 -->
